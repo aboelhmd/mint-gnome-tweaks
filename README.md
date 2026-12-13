@@ -71,3 +71,7 @@ Edit `KIDS` and `ADMIN` at the top of `kids-logout.sh`, then run `sudo bash kids
 ### PIN unlock
 
 This changes `/etc/pam.d/gdm-password` and keeps a backup. It reads the PIN hash from `/etc/cinnamon-pin` in `pam_pwdfile` format (`user:hash`, hash made with `mkpasswd`), and needs `libpam-pwdfile`. A PIN is weaker than a password. Keep a root terminal open while you test it.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The exception is `gnome-shell/patches/appindicator-left-click.patch`: it modifies the AppIndicator extension and is GPL-2.0-or-later, like the extension itself.
