@@ -1,0 +1,7 @@
+{
+  "uuid": "lockscreen-clear@local",
+  "name": "Clear lock screen",
+  "description": "Less blur and dimming on the lock screen so the wallpaper stays visible.",
+  "shell-version": ["46"],
+  "session-modes": ["user", "unlock-dialog"]
+}

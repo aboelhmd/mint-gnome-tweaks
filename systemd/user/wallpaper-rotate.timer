@@ -1,0 +1,10 @@
+[Unit]
+Description=Change the desktop wallpaper automatically
+
+[Timer]
+OnCalendar=hourly
+AccuracySec=1min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

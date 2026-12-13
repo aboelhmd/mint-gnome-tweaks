@@ -1,0 +1,6 @@
+[Unit]
+Description=Change the desktop wallpaper
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/wallpaper-rotate.py

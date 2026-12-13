@@ -1,0 +1,6 @@
+[Unit]
+Description=Log out the kids' accounts while the admin is using the PC
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/kids-logout.sh

@@ -1,0 +1,6 @@
+{
+  "uuid": "arabic-super-remap@local",
+  "name": "Arabic Super Remap",
+  "description": "When an Arabic layout is active, Super+<Arabic letter> runs the shortcut bound to Super+<the Latin letter on the same key>.",
+  "shell-version": ["46"]
+}

@@ -1,0 +1,23 @@
+[/]
+custom-keybindings=['/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom1/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom2/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom3/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom4/']
+screensaver=['<Control><Alt>l']
+
+[custom-keybindings/custom1]
+binding='<Super>l'
+command='loginctl lock-session'
+name='Lock screen (Super+L)'
+
+[custom-keybindings/custom2]
+binding='<Alt>z'
+command='@HOME@/.local/bin/crow-translate-selection.sh'
+name='Crow Translate: translate selection'
+
+[custom-keybindings/custom3]
+binding='<Alt>e'
+command='@HOME@/.local/bin/speak-selection.sh'
+name='Speak selection (Google TTS direct)'
+
+[custom-keybindings/custom4]
+binding='<Alt>r'
+command='@HOME@/.local/bin/crow-ocr-translate.sh'
+name='Crow Translate: OCR screen area and translate'

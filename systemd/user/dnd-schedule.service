@@ -1,0 +1,6 @@
+[Unit]
+Description=Apply scheduled Do Not Disturb (23:00-08:50)
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/dnd-schedule.sh

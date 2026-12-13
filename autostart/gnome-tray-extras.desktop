@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=GNOME tray extras
+Exec=/usr/bin/python3 @HOME@/.local/bin/gnome-tray-extras.py
+X-GNOME-Autostart-Delay=10

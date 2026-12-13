@@ -1,0 +1,6 @@
+{
+  "uuid": "show-desktop-toggle@local",
+  "name": "Show Desktop Toggle",
+  "description": "D-Bus method org.local.ShowDesktop.Toggle: minimize all windows of the workspace, call again to restore them. Used by the Super+Arabic-yeh shortcut.",
+  "shell-version": ["46"]
+}

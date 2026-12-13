@@ -1,0 +1,29 @@
+--- a/indicatorStatusIcon.js
++++ b/indicatorStatusIcon.js
+@@ -407,6 +407,26 @@
+             return Clutter.EVENT_PROPAGATE;
+         }
+ 
++        // LOCAL PATCH: a single left click activates the app (opens its window) when the app supports
++        // Activate; the menu stays on right click. Apps without Activate still get the menu on left click.
++        // Ayatana-based items without Activate: left click triggers their secondary action instead
++        if (event.get_button() === Clutter.BUTTON_PRIMARY &&
++            ['mint-updates-gnome', 'warp-toggle'].includes(this._indicator.id)) {
++            if (Main.panel.menuManager.activeMenu)
++                Main.panel.menuManager._closeMenu(true, Main.panel.menuManager.activeMenu);
++            this._indicator.secondaryActivate(event.get_time(), ...event.get_coords());
++            return Clutter.EVENT_STOP;
++        }
++
++        if (event.get_button() === Clutter.BUTTON_PRIMARY &&
++            this._indicator.supportsActivation !== false &&
++            !['wallpaper-tray'].includes(this._indicator.id)) {
++            if (Main.panel.menuManager.activeMenu)
++                Main.panel.menuManager._closeMenu(true, Main.panel.menuManager.activeMenu);
++            this._indicator.open(...event.get_coords(), event.get_time());
++            return Clutter.EVENT_STOP;
++        }
++
+         const doubleClickHandled = this._maybeHandleDoubleClick(event);
+         if (doubleClickHandled === Clutter.EVENT_PROPAGATE &&
+             event.get_button() === Clutter.BUTTON_PRIMARY &&

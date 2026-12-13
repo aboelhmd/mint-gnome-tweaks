@@ -1,0 +1,10 @@
+[Unit]
+Description=Check scheduled Do Not Disturb every minute and at login
+
+[Timer]
+OnStartupSec=5
+OnCalendar=*:*:00
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target
