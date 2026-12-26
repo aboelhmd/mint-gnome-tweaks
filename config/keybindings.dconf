@@ -1,11 +1,6 @@
 [/]
-custom-keybindings=['/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom1/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom2/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom3/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom4/']
-screensaver=['<Control><Alt>l']
-
-[custom-keybindings/custom1]
-binding='<Super>l'
-command='loginctl lock-session'
-name='Lock screen (Super+L)'
+custom-keybindings=['/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom2/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom3/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom4/']
+screensaver=['<Super>l', '<Control><Alt>l']
 
 [custom-keybindings/custom2]
 binding='<Alt>z'
